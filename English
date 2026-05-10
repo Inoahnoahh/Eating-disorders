@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eating Disorders</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f0f4f8;
+            --surface: #ffffff;
+            --surface-strong: #edf2f7;
+            --text: #1f2937;
+            --muted: #57606a;
+            --accent: #3b82f6;
+            --accent-soft: #dbeafe;
+            --border: rgba(99, 102, 241, 0.16);
+            --shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Inter', system-ui, sans-serif;
+            background: radial-gradient(circle at top, #e7f0ff 0%, #f7fafc 42%, #f0f4f8 100%);
+            color: var(--text);
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(59,130,246,0.14), rgba(20,83,144,0.04));
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .page {
+            width: min(1200px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 32px 0 48px;
+        }
+
+        .hero {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            box-shadow: var(--shadow);
+            padding: 36px 32px;
+            margin-bottom: 28px;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px;
+            font-size: clamp(2.4rem, 4vw, 3.6rem);
+            line-height: 1.05;
+            letter-spacing: -0.04em;
+            color: #102a43;
+        }
+
+        .hero p {
+            margin: 0;
+            max-width: 780px;
+            color: var(--muted);
+            font-size: 1.05rem;
+            line-height: 1.85;
+        }
+
+        .section {
+            display: grid;
+            gap: 24px;
+        }
+
+        .section-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 28px 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .section-card h2 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #172b4d;
+            font-size: 1.75rem;
+        }
+
+        .section-card h3,
+        .section-card h4 {
+            margin: 24px 0 10px;
+            color: #334155;
+        }
+
+        .section-card p {
+            margin: 0 0 16px;
+            color: var(--muted);
+        }
+
+        .section-card ul {
+            margin: 0 0 16px 20px;
+            color: var(--muted);
+        }
+
+        .section-card li {
+            margin-bottom: 10px;
+        }
+
+        .section-card .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 0.85rem;
+            border-radius: 999px;
+            background: var(--accent-soft);
+            color: #1d4ed8;
+            font-size: 0.95rem;
+            margin-bottom: 18px;
+            width: fit-content;
+        }
+
+        .section-card .tag::before {
+            content: '';
+            display: inline-block;
+            width: 0.55rem;
+            height: 0.55rem;
+            border-radius: 999px;
+            background: #3b82f6;
+        }
+
+        .conclusion {
+            background: var(--surface-strong);
+            border-radius: 24px;
+            padding: 26px 30px;
+            border: 1px solid rgba(148,163,184,0.32);
+            color: var(--text);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 0.95rem;
+            color: #667085;
+        }
+
+        @media (max-width: 720px) {
+            .hero,
+            .section-card,
+            .conclusion {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <span class="tag">Mental health awareness</span>
+            <h1>Eating Disorders</h1>
+            <p>Eating disorders involve a disordered relationship with food and/or body shape and weight that drives compulsive behaviors such as restrictive eating, avoiding certain foods, binge eating, self-induced vomiting/laxative misuse, or excessive exercise. Most affected people are teenagers, young adults, extreme athletes, or idols.</p>
+            <p>There are different causes for an eating disorder to develop, for example someone feels unhappy with their own body and therefore decides to skip meals, eat less, or stop eating at all. Athletes often think that weighing less means performing better. In other cases, the body just adapts to the heavy training an athlete goes through. That is what’s known as Relative Energy Deficiency in Sport (RED-S).</p>
+        </section>
+
+        <section class="section">
+            <article class="section-card">
+                <div class="tag">Anorexia nervosa</div>
+                <h2>Anorexia nervosa</h2>
+                <p>Anorexia is a serious eating disorder where a person severely restricted eating, has an intense fear of gaining weight, and sees their body in a distorted way (feels “overweight” even when underweight). It’s not about willpower or dieting — it’s a mental and physical illness that affects how the brain thinks about food, weight, and control.</p>
+
+                <h3>Common signs</h3>
+                <h4>Behavioral</h4>
+                <ul>
+                    <li>Eating very little or skipping meals</li>
+                    <li>Avoiding foods seen as “fattening”</li>
+                    <li>Obsessively counting calories or weighing food</li>
+                    <li>Excessive exercise to “burn off” food</li>
+                    <li>Lying about or hiding eating habits</li>
+                </ul>
+
+                <h4>Physical</h4>
+                <ul>
+                    <li>Noticeable weight loss or being underweight</li>
+                    <li>Feeling cold all the time</li>
+                    <li>Dizziness, fatigue, fainting</li>
+                    <li>Hair thinning, dry skin</li>
+                    <li>Irregular or missed periods</li>
+                    <li>Trouble sleeping</li>
+                </ul>
+
+                <h4>Psychological</h4>
+                <ul>
+                    <li>Intense fear of gaining weight</li>
+                    <li>Feeling guilty after eating</li>
+                    <li>Seeing yourself as “bigger” than you are</li>
+                    <li>Anxiety, irritability, or depression</li>
+                    <li>Constant thoughts about food, weight, or body shape</li>
+                </ul>
+            </article>
+
+            <article class="section-card">
+                <div class="tag">Bulimia nervosa</div>
+                <h2>Bulimia nervosa</h2>
+                <p>Bulimia is an eating disorder marked by a cycle of binge eating (eating a large amount of food with a feeling of loss of control) followed by purging to “undo” it — such as vomiting, laxatives, fasting, or excessive exercise. People with bulimia are often at a normal weight, so it can be harder to notice.</p>
+
+                <h3>Common signs</h3>
+                <h4>Behavioral</h4>
+                <ul>
+                    <li>Episodes of eating large amounts of food quickly and secretly</li>
+                    <li>Going to the bathroom right after meals</li>
+                    <li>Using laxatives, vomiting, or over-exercising after eating</li>
+                    <li>Strict dieting between binges</li>
+                    <li>Feeling out of control around food</li>
+                </ul>
+
+                <h4>Physical</h4>
+                <ul>
+                    <li>Sore throat, swollen cheeks/jaw</li>
+                    <li>Dental problems from stomach acid</li>
+                    <li>Bloating, stomach pain</li>
+                    <li>Dehydration, dizziness</li>
+                    <li>Irregular periods</li>
+                    <li>Calluses on knuckles (from induced vomiting)</li>
+                </ul>
+
+                <h4>Psychological</h4>
+                <ul>
+                    <li>Intense shame or guilt after eating</li>
+                    <li>Fear of gaining weight</li>
+                    <li>Mood swings, anxiety, or depression</li>
+                    <li>Constant thoughts about food and body shape</li>
+                </ul>
+            </article>
+
+            <article class="section-card">
+                <div class="tag">Binge eating disorder</div>
+                <h2>Binge eating disorder</h2>
+                <p>Binge eating disorder (BED) is an eating disorder where a person has repeated episodes of eating large amounts of food with a feeling of loss of control, without purging afterward.</p>
+
+                <h3>Common signs</h3>
+                <h4>Behavioral</h4>
+                <ul>
+                    <li>Eating much more quickly than normal</li>
+                    <li>Eating until uncomfortably full</li>
+                    <li>Eating large amounts when not physically hungry</li>
+                    <li>Eating alone out of embarrassment</li>
+                    <li>Frequent dieting that doesn’t stop the binges</li>
+                </ul>
+
+                <h4>Physical</h4>
+                <ul>
+                    <li>Fluctuating weight</li>
+                    <li>Digestive discomfort, bloating</li>
+                    <li>Fatigue after binges</li>
+                    <li>Sleep problems</li>
+                </ul>
+
+                <h4>Psychological</h4>
+                <ul>
+                    <li>Feeling out of control during eating</li>
+                    <li>Shame, guilt, or disgust afterward</li>
+                    <li>Emotional eating (using food to cope with stress, sadness, boredom)</li>
+                    <li>Persistent thoughts about food and eating</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="conclusion">
+            <p>If you recognize any of the signs or behaviors mentioned above, it may be helpful to talk to a qualified professional or someone you trust. Getting support early can make a real difference and help you improve your overall well-being. Taking time to understand what you are going through is a positive step toward building a healthier relationship with food, your body, and your daily life.</p>
+        </section>
+
+        <footer>
+            &copy; 2026 Eating Disorders Information.
+        </footer>
+    </main>
+</body>
+</html>
